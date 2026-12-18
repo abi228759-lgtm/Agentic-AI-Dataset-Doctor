@@ -1,5 +1,21 @@
 # Agentic AI Dataset Doctor (datatoinsights.ai)
+# Agentic AI Dataset Doctor
+A multi-agent system that inspects, diagnoses, cleans and validates datasets.
 
+# By
+Abitha.M
+DMI College of Engineering, 2026-2027
+
+## Run
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python -m streamlit run app.py
+
+## Folders
+- pages: Attendance and Medicine Alert tools
+- test_data: sample CSV files
+- docs: project report and presentation
 ## Run on Windows (VS Code)
 1. Install Python 3.12 (tick "Add Python to PATH").
 2. Unzip, then in VS Code: File > Open Folder > dataset_doctor.
